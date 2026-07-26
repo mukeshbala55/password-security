@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Password Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🔐 Cyber Password Analyzer</h1>
+
+    <input type="password" id="password" placeholder="Enter your password">
+
+    <div class="strength-bar">
+        <div id="bar"></div>
+    </div>
+
+    <p id="strength-text"></p>
+
+    <div id="suggestions"></div>
+
+    <button onclick="generatePassword()">Suggest Strong Password</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
